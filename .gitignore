@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+election_data.json
+.dist/
+mysql-connector-python
